@@ -51,7 +51,8 @@ See [Other agents](#other-agents) for what exactly is written where.
 **Command-line tool** for storing tokens and unlocking password managers in your own terminal:
 
 ```bash
-npm install -g github:Benewe1337/tresor      # or, once on npm: npm install -g @benewe1337/tresor
+npm install -g https://github.com/Benewe1337/tresor/archive/refs/heads/main.tar.gz
+# or, once on npm: npm install -g @benewe1337/tresor
 tresor --help
 ```
 
