@@ -109,8 +109,6 @@ tresor link db pass "work/postgres#user"
 | `protonpass` | `pass-cli` | `pass://vault/item/field` | `pass-cli login` (personal access token sessions last 2 h) |
 | `dashlane` | `dcli` | `dl://<item id>/<field>` | `dcli devices register` + `DASHLANE_SERVICE_DEVICE_KEYS`, or an unlocked `dcli` |
 | `keeper` | `keeper` | `record UID[#password\|username\|totp\|field]` | `keeper this-device persistent-login on` |
-| `pass` | `pass` | `path[#field]` | gpg-agent |
-| `gopass` | `gopass` | `path[#key]` | gpg-agent / age |
 | `lastpass` | `lpass` | `name or id[#field]` | `lpass login` |
 | `aws-sm` | `aws` | `name or ARN[@stage][#jsonKey]` | any AWS credentials (`AWS_PROFILE`, SSO …) |
 | `azure-kv` | `az` | `vault/secret[/version]` or the secret id URL | `az login` |
@@ -295,8 +293,4 @@ docker run --rm -v "$PWD":/src:ro node:22-bookworm bash /src/scripts/linux-integ
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE): free for personal use, hobby projects, research, education and non-profit organisations.
-
-**Commercial use** (at work, for clients, inside a company) needs a separate license. Open an issue or contact [@Benewe1337](https://github.com/Benewe1337) on GitHub.
-
-Versions up to and including 0.2.0 (commit `c282ed5`) were published under the MIT License; copies of those versions keep that license.
+[MIT](LICENSE)

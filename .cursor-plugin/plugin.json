@@ -7,7 +7,7 @@
   },
   "homepage": "https://github.com/Benewe1337/tresor",
   "repository": "https://github.com/Benewe1337/tresor",
-  "license": "PolyForm-Noncommercial-1.0.0",
+  "license": "MIT",
   "keywords": [
     "secrets",
     "api-tokens",
